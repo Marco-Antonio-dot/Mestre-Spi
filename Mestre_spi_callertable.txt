@@ -1,0 +1,10 @@
+main
+	__CC2DW
+		____DoICP
+	SPI1_Init
+	nrf_write_reg
+		SPI1_Write
+	Button
+		Delay_500us
+	SPI1_Write
+interrupt
